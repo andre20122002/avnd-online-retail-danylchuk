@@ -1,0 +1,27 @@
+{
+ "rows_raw": 1067371,
+ "cols_raw": 8,
+ "mem_raw_mb": 117.3,
+ "date_min": "2009-12-01",
+ "date_max": "2011-12-09",
+ "xlsx_mb": 43.5,
+ "checks": {
+  "повні дублікати рядків": 34335,
+  "без CustomerID": 243007,
+  "без опису товару": 4382,
+  "скасування (рахунок з C)": 19494,
+  "службові коди (не товар)": 6093,
+  "кількість <= 0 (не скасування)": 3457,
+  "ціна <= 0": 6207
+ },
+ "rows_sales": 776577,
+ "rows_returns": 17586,
+ "share_left": 0.7276,
+ "customers": 5852,
+ "countries": 41,
+ "invoices": 36594,
+ "products": 4619,
+ "mem_sales_before_mb": 91.6,
+ "mem_sales_after_mb": 31.1,
+ "parquet_sales_mb": 5.9
+}
